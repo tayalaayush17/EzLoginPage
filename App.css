@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #fff8f5;
+  background-image: url("https://www.transparenttextures.com/patterns/paisley.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #2e2e2e;
+}
+
+.page {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 60px 8%;
+  gap: 60px;
+}
+
+.left {
+  flex: 1;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #222;
+  max-width: 400px;
+}
+
+.right {
+  flex: 1;
+  max-width: 450px;
+}
+
+.right h2 {
+  font-family: "Georgia", serif;
+  font-size: 28px;
+  margin-bottom: 8px;
+  color: #2b2b2b;
+}
+
+.right p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input,
+textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 15px;
+  width: 100%;
+  outline: none;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #e2603d;
+}
+
+textarea {
+  resize: none;
+  height: 100px;
+}
+
+button {
+  width: 120px;
+  padding: 10px;
+  background-color: #e2603d;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+  align-self: flex-start;
+}
+
+button:hover {
+  background-color: #cc5031;
+}
+
+.error {
+  font-size: 12px;
+  color: red;
+  margin-top: -8px;
+}
+
+.contact-info {
+  margin-top: 20px;
+  color: #e2603d;
+  font-size: 14px;
+}
+
+.contact-info a {
+  color: #e2603d;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .page {
+    flex-direction: column;
+    padding: 30px;
+  }
+
+  .left,
+  .right {
+    max-width: 100%;
+  }
+
+  .right h2 {
+    text-align: center;
+  }
+}
